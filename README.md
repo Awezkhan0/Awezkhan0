@@ -27,4 +27,4 @@ I'm an IT professional based in Leicester.
 - Microsoft 365 Certified: Endpoint Administrator Associate (MD-102)
 - Microsoft Certified: Azure Fundamentals (AZ-900)
 
-[LinkedIn](https://www.linkedin.com/in/awez-khan-474987327/)
+[LinkedIn](https://www.linkedin.com/in/awez-khan/)
