@@ -1,5 +1,4 @@
 # Hi, I'm Awez Khan 
-### Desktop Engineer → Aspiring Cloud Engineer ☁️
 
 ## Azure Cloud Projects
 
