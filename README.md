@@ -1,7 +1,5 @@
 # Hi, I'm Awez Khan
 
-I'm an IT professional based in Leicester.
-
 ## Microsoft Intune & Entra ID Labs
 
 - [Entra Join & Dynamic Device Groups](https://github.com/Awezkhan0/MD-102-Endpoint-Administrator-Labs/tree/main/Lab-01-Entra-Join-and-Dynamic-Groups)
